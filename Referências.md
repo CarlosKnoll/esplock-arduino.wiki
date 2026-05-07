@@ -44,5 +44,5 @@ Esta página reúne referências úteis para compreender o ESPLock Arduino e sua
 
 # Diversos
 
-[CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
-[Tauri v2](https://v2.tauri.app/)
+* [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
+* [Tauri v2](https://v2.tauri.app/)
