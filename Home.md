@@ -70,7 +70,7 @@ O arquivo `platformio.ini` declara as principais dependências e suas respectiva
 
 ***
 
-# [Referências](Referências)
+# Referências
 * [Visual Studio Code](https://code.visualstudio.com/Download)
 * [PlatformIO](https://platformio.org/)
 * [Documentação - platformio.ini](https://docs.platformio.org/en/latest/projectconf/index.html)
