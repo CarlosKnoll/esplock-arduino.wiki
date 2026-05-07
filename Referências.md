@@ -6,19 +6,19 @@ Esta página reúne referências úteis para compreender o ESPLock Arduino e sua
 
 # Projeto
 
+* [Repositório esplock-apps](https://github.com/CarlosKnoll/esplock-apps/)
 * [Repositório esplock-arduino](https://github.com/CarlosKnoll/esplock)
 * [Repositório esplock-espidf](https://github.com/CarlosKnoll/esplock-espidf/)
-* [Repositório esplock-apps](https://github.com/CarlosKnoll/esplock-apps/)
 
 ***
 
 # Plataforma
 
-* [Visual Studio Code](https://code.visualstudio.com/Download)
+* [Arduino Core for ESP32](https://github.com/espressif/arduino-esp32)
 * [PlatformIO](https://platformio.org/)
 * [platformio.ini](https://docs.platformio.org/en/latest/projectconf/index.html)
 * [PlatformIO: Espressif 32](https://docs.platformio.org/en/latest/platforms/espressif32.html)
-* [Arduino Core for ESP32](https://github.com/espressif/arduino-esp32)
+* [Visual Studio Code](https://code.visualstudio.com/Download)
 
 ***
 
@@ -32,13 +32,13 @@ Esta página reúne referências úteis para compreender o ESPLock Arduino e sua
 
 # Bibliotecas usadas
 
-* [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
-* [SQLite3 Arduino ESP32 library](https://github.com/siara-cc/esp32_arduino_sqlite3_lib)
-* [Heltec ESP32 Dev-Boards](https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series)
+* [ArduinoJson](https://arduinojson.org/)
 * [AsyncElegantOTA](https://github.com/ayushsharma82/AsyncElegantOTA)
 * [ESP32Time](https://github.com/fbiego/ESP32Time)
-* [ArduinoJson](https://arduinojson.org/)
+* [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+* [Heltec ESP32 Dev-Boards](https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series)
 * [MFRC522 RFID library](https://github.com/miguelbalboa/rfid)
+* [SQLite3 Arduino ESP32 library](https://github.com/siara-cc/esp32_arduino_sqlite3_lib)
 
 ***
 
