@@ -14,9 +14,10 @@ Na página a seguir se encontram detalhes sobre o kit utilizado durante o desenv
 
 Esta versão do projeto utiliza o Framework Arduino, através da extensão PlatformIO do software Visual Studio Code.
 
-* [PlatformIO](https://platformio.org/)
-  * Instalação
-  * Configurações (`platformio.ini`)
+* [PlatformIO](https://github.com/CarlosKnoll/esplock-arduino/wiki/PlatformIO)
+  * [Instalação](https://github.com/CarlosKnoll/esplock-arduino/wiki/PlatformIO#instala%C3%A7%C3%A3o-e-inicializa%C3%A7%C3%A3o-do-projeto)
+  * [Configurações (`platformio.ini`)](https://github.com/CarlosKnoll/esplock-arduino/wiki/PlatformIO#arquivo-platformioini)
+  * [Utilização](https://github.com/CarlosKnoll/esplock-arduino/wiki/PlatformIO#utilizando-o-ambiente)
 
 ***
 
