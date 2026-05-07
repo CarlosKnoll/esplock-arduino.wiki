@@ -1,4 +1,4 @@
-Esta página documenta detalhes relevantes sobre o ambiente de desenvolvimento PlatformIO utilizando o framework Arduino.
+Esta página documenta detalhes relevantes sobre o ambiente de desenvolvimento [PlatformIO](https://platformio.org/) utilizando o framework Arduino.
 
 O arquivo central é `platformio.ini`, localizado na raiz do projeto `esplock`.
 
