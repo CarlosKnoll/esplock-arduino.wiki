@@ -73,6 +73,22 @@ O SPI é inicializado com os pinos definidos pelo projeto. Em seguida, o MFRC522
 
 A função `printHex()` percorre os bytes do UID e monta uma string hexadecimal em maiúsculas.
 
+<details>
+  <summary><strong>Visualizar o código</strong></summary>
+
+  ```cpp
+void printHex(byte *buffer, byte bufferSize) {
+    for (byte i = 0; i < bufferSize; i++) {
+        id.concat(String(buffer[i] < 0x10 ? " 0" : ""));
+        id.concat(String(buffer[i], HEX));
+        id.toUpperCase();
+    }
+}
+  ```
+
+</details>
+<br>
+
 O formato final é semelhante a:
 
 ```text
@@ -131,6 +147,32 @@ No modo normal, o loop chama `access()`.
 5. Retorna `FALSE`, `NOME;TAG` ou string vazia.
 
 Se o acesso for válido, o banco registra o evento e os relés são acionados.
+
+<details>
+  <summary><strong>Visualizar o código</strong></summary>
+
+  ```cpp
+String access(){
+    String date = rtc.getTime("%m/%d/%y");
+    String tag = newCard();
+    if (date == "01/01/70"){
+        printMessage("ESPLOCK\n Atualize o horario.");
+        return "";
+    }
+    else{
+        if (tag != ""){
+            return dbAccessCheck(tag);
+        }
+        else {
+            printMessage("ESPLOCK");
+            return "";
+        }
+    }
+}
+  ```
+
+</details>
+<br>
 
 ***
 
