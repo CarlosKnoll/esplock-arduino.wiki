@@ -6,7 +6,7 @@ Esta wiki tem como propósito a documentação do projeto e a experiência com o
 
 Na página a seguir se encontram detalhes sobre o kit utilizado durante o desenvolvimento do projeto.
 
-* [Heltec WiFi LoRa 32 (V2)](https://github.com/CarlosKnoll/esplock-espidf/wiki/Características-‐-Kit-Heltec-WiFi-LoRa-32-(V2))
+* [Heltec WiFi LoRa 32 (V2)](Kit-Heltec-WiFi-LoRa-32-(V2))
 
 ***
 
