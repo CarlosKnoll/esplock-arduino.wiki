@@ -57,7 +57,7 @@ framework = arduino
 
 Este bloco padronizado carrega as várias configurações de projeto, informando ao PlatformIO, neste caso: Que o alvo é um ESP32 da família Heltec WiFi LoRa 32, utilizando o framework Arduino sobre a plataforma Espressif 32.
 
-Para este projeto, o arquivo `platformio.ini` contém alguns campos a mais. Na sequência serão detalhados estes campos, porém a [documentação completa](https://docs.platformio.org/en/latest/projectconf/index.html) pode ser acessada para mais informações;
+Para este projeto, o arquivo [platformio.ini](https://github.com/CarlosKnoll/esplock-arduino/blob/main/platformio.ini) contém alguns campos a mais. Na sequência serão detalhados estes campos, porém a [documentação completa](https://docs.platformio.org/en/latest/projectconf/index.html) pode ser acessada para mais informações;
 
 <details>
   <summary><strong>Visualizar o código</strong></summary>
